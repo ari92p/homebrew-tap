@@ -1,4 +1,4 @@
-cask "display-volume-keys" do
+cask "ddc-control" do
   version "1.1.1"
   sha256 "0de19e4955c367a19d06a29886158cb009564824951aa957eb62b86eba18321b"
 
