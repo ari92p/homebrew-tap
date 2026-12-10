@@ -2,10 +2,10 @@ cask "display-volume-keys" do
   version "1.1.1"
   sha256 "0de19e4955c367a19d06a29886158cb009564824951aa957eb62b86eba18321b"
 
-  url "https://github.com/ari92p/display-volume-keys/releases/download/v#{version}/DDCControl-#{version}.zip"
+  url "https://github.com/ari92p/ddc-control/releases/download/v#{version}/DDCControl-#{version}.zip"
   name "DDC Control"
   desc "Control external display volume and move windows to the MacBook from the menu bar"
-  homepage "https://github.com/ari92p/display-volume-keys"
+  homepage "https://github.com/ari92p/ddc-control"
 
   livecheck do
     url :url
