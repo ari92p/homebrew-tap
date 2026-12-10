@@ -1,6 +1,6 @@
 cask "ddc-control" do
-  version "1.1.1"
-  sha256 "0de19e4955c367a19d06a29886158cb009564824951aa957eb62b86eba18321b"
+  version "1.2.0"
+  sha256 "566b6013276061894db141a9efde5bdce719c4c3bdcf57ce96828ca980801e32"
 
   url "https://github.com/ari92p/ddc-control/releases/download/v#{version}/DDCControl-#{version}.zip"
   name "DDC Control"
